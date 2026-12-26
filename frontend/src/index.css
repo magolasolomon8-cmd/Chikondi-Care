@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import "@fontsource/poppins/400.css";
+@import "@fontsource/poppins/500.css";
+@import "@fontsource/poppins/600.css";
+@import "@fontsource/poppins/700.css";
+
+@layer base {
+  body {
+    font-family: "Poppins", sans-serif;
+  }
+}
+
+/* Global ChikondiCare notification position */
+ol:has(> li[data-swipe-direction][data-state]) {
+  position: fixed;
+  inset: max(1rem, env(safe-area-inset-top)) 0 auto;
+  margin: 0 auto;
+  width: min(24rem, calc(100% - 2rem));
+  padding: 0;
+  translate: none;
+  transform: none;
+  z-index: 150;
+}
